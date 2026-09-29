@@ -1,4 +1,4 @@
-## 5. System Overview
+## System Overview
 
 The system consists of two distinct sub-systems that operate in sequence.
 
